@@ -1,0 +1,14 @@
+{
+  "name": "telegram-chat-year-in-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "demo": "node tools/demo.mjs",
+    "analyze": "node tools/import.mjs analyze",
+    "build:private": "node tools/import.mjs build",
+    "test": "node --test tools/model.test.mjs"
+  }
+}

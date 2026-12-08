@@ -1,0 +1,32 @@
+{
+  "title": "Петушиная ярмарка",
+  "start": "2026-01-01",
+  "end": "2026-12-07",
+  "timezone": "Europe/Moscow",
+  "sourceTimezone": "Europe/Moscow",
+  "useCover": true,
+  "reviewedCoverage": false,
+  "narration": "",
+  "aliases": { "user501": "Лера", "user502": "Миша" },
+  "exclude": [],
+  "bots": [],
+  "topicRoots": [],
+  "rateMin": 30,
+  "awardMin": 5,
+  "phraseMin": 5,
+  "shortLength": 35,
+  "showSwear": true,
+  "checkedSwear": [],
+  "participationDays": {},
+  "stickerFiles": {},
+  "awards": {
+    "total": "Главный голос чата",
+    "swear": false
+  },
+  "words": [
+    { "value": "я уже выхожу", "caption": "Универсальная оценка времени прибытия.", "approved": false }
+  ],
+  "moments": [
+    { "date": "2026-12-05", "title": "Репетиция ярмарки", "caption": "", "quote": "", "authors": [], "approved": false }
+  ]
+}
